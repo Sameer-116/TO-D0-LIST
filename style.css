@@ -1,0 +1,91 @@
+body {
+    font-family: Arial, sans-serif;
+    background-image: url(https://t4.ftcdn.net/jpg/19/55/31/77/360_F_1955317728_tPT7iCuJhRcAmTTTgWWeE53GZoUbUTcq.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+   
+    margin: 0;
+    padding: 0;
+    
+}
+
+.container {
+    width: 400px;
+    margin: 50px auto;
+    background-image: url(todo);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+h2 {
+    text-align: center;
+}
+
+input {
+    width: 95%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    color: white;
+}
+
+.register-btn {
+    width: 100%;
+    background: green;
+}
+
+.login-btn {
+    width: 100%;
+    background: blue;
+}
+
+.add-btn {
+    background: green;
+}
+
+.edit-btn {
+    background: orange;
+}
+
+.delete-btn {
+    background: red;
+}
+
+.logout-btn {
+    width: 100%;
+    background: black;
+    margin-top: 20px;
+}
+
+.switch-link {
+    text-align: center;
+    color: blue;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #eee;
+    padding: 10px;
+    margin: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hidden {
+    display: none;
+}
+
